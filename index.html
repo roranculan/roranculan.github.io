@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4410夜魔影院_免费电影在线观看_高清电影平台</title>
+<meta name="description" content="4410夜魔影院官方网站，专注免费电影高清播放与原创影视内容，汇聚专业创作者与优质片单，打造值得信赖的免费电影内容平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314121f'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23ff3b5c' stroke-width='4'/%3E%3Cpath d='M27 24l14 8-14 8z' fill='%23ff3b5c'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0d0d12;
+  --panel:#15151d;
+  --panel2:#1c1c27;
+  --line:#2c2c3a;
+  --text:#e8e8f0;
+  --muted:#9a9aae;
+  --accent:#ff3b5c;
+  --accent2:#ffb020;
+  --glow:rgba(255,59,92,.35);
+  --radius:14px;
+  --header-h:64px;
+  --notice-h:40px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + var(--notice-h) + 12px)}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--ink);color:var(--text);line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:12px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;font-weight:700}
+h2{font-size:clamp(21px,2.6vw,30px);line-height:1.3;letter-spacing:.01em}
+h3{font-size:17px;line-height:1.45}
+.muted{color:var(--muted)}
+.section{padding:56px 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.section-head p{font-size:14px;color:var(--muted);max-width:520px}
+.tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:20px;background:rgba(255,59,92,.13);color:#ff8fa1;border:1px solid rgba(255,59,92,.28)}
+.tag.gold{background:rgba(255,176,32,.12);color:#ffcf70;border-color:rgba(255,176,32,.3)}
+.tag.cool{background:rgba(90,150,255,.13);color:#9bc0ff;border-color:rgba(90,150,255,.3)}
+
+/* 公告条 + 页头 吸顶 */
+.sticky-top{position:sticky;top:0;z-index:120}
+.notice{
+  height:var(--notice-h);background:linear-gradient(90deg,#ff3b5c,#ff7a2f 55%,#ffb020);
+  color:#180a0e;font-size:13px;font-weight:600;display:flex;align-items:center;overflow:hidden;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;width:100%}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:#180a0e;flex:none;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.notice .txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice .more{margin-left:auto;flex:none;font-size:12px;border:1px solid rgba(24,10,14,.4);padding:2px 10px;border-radius:20px}
+header.site{
+  background:rgba(13,13,18,.94);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);height:var(--header-h);
+}
+header.site .wrap{height:100%;display:flex;align-items:center;gap:26px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:.01em;flex:none}
+.logo .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--accent),#ff7a2f);display:grid;place-items:center;box-shadow:0 0 18px var(--glow)}
+.logo .mark svg{width:16px;height:16px}
+nav.main{display:flex;gap:4px;flex:1}
+nav.main a{padding:8px 13px;border-radius:8px;font-size:14px;color:var(--muted);transition:.2s}
+nav.main a:hover{color:#fff;background:var(--panel2)}
+.searchbox{display:flex;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:22px;padding:5px 6px 5px 14px;width:240px;flex:none;transition:.2s}
+.searchbox:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,59,92,.12)}
+.searchbox input{background:none;border:none;outline:none;color:var(--text);font-size:13px;width:100%}
+.searchbox button{width:30px;height:30px;border-radius:50%;background:var(--accent);display:grid;place-items:center;flex:none}
+.burger{display:none;width:38px;height:38px;border:1px solid var(--line);border-radius:9px;place-items:center;flex:none}
+search-feedback{display:none}
+#searchTip{font-size:12px;color:var(--accent2);margin-top:8px;display:none}
+
+/* 首屏 */
+.hero{position:relative;padding:52px 0 60px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(700px 420px at 78% 8%,rgba(255,59,92,.16),transparent 65%),
+  radial-gradient(520px 380px at 12% 92%,rgba(255,176,32,.09),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:44px;align-items:center}
+.hero h1{font-size:clamp(30px,4.1vw,52px);line-height:1.16;letter-spacing:-.01em;margin:14px 0 18px;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:15.5px;color:#c9c9d8;max-width:600px}
+.hero .lead strong{color:#fff;font-weight:700}
+.badge-official{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:#ffd7dd;background:rgba(255,59,92,.12);border:1px solid rgba(255,59,92,.35);padding:5px 12px;border-radius:20px}
+.btnrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:11px;font-size:14px;font-weight:700;transition:.2s;border:1px solid transparent}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 26px rgba(255,59,92,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,59,92,.44)}
+.btn-ghost{border-color:var(--line);color:#d5d5e2;background:var(--panel)}
+.btn-ghost:hover{border-color:var(--accent);color:#fff}
+.herostats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;border-top:1px solid var(--line);padding-top:22px}
+.herostats .num{font-size:clamp(20px,2.4vw,28px);font-weight:800;color:#fff;letter-spacing:-.01em}
+.herostats .num span{font-size:13px;color:var(--accent);font-weight:700;margin-left:2px}
+.herostats .lbl{font-size:12px;color:var(--muted);margin-top:2px}
+.hero-art{position:relative}
+.hero-art .frame{border-radius:18px;overflow:hidden;border:1px solid #35354a;box-shadow:0 26px 60px rgba(0,0,0,.55)}
+.hero-art .frame img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-art .float{position:absolute;left:-20px;bottom:-20px;background:rgba(21,21,29,.94);border:1px solid var(--line);border-radius:14px;padding:12px 16px;display:flex;align-items:center;gap:12px;backdrop-filter:blur(10px);box-shadow:0 12px 28px rgba(0,0,0,.5)}
+.hero-art .float .playmini{width:38px;height:38px;border-radius:50%;background:var(--accent);display:grid;place-items:center;flex:none}
+.hero-art .float b{font-size:13px;display:block}
+.hero-art .float small{font-size:11px;color:var(--muted)}
+
+/* 通用卡片 */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);transition:.22s}
+.card:hover{border-color:#3d3d52;transform:translateY(-3px);box-shadow:0 14px 32px rgba(0,0,0,.45)}
+.cover{position:relative;overflow:hidden;border-radius:12px 12px 0 0;background:#22222e}
+.cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.cover .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.55))}
+.cover .play .btnplay{width:48px;height:48px;border-radius:50%;background:rgba(255,59,92,.92);display:grid;place-items:center;box-shadow:0 0 0 8px rgba(255,59,92,.16)}
+.cover .dur{position:absolute;right:9px;bottom:9px;font-size:11px;background:rgba(0,0,0,.72);padding:2px 7px;border-radius:5px;color:#eee}
+
+/* 焦点 + 视频列表 */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px}
+.focus-main .body{padding:18px 20px 20px}
+.focus-main h3{font-size:21px;margin:8px 0 10px}
+.focus-main p{font-size:13.5px;color:var(--muted)}
+.meta{display:flex;align-items:center;gap:14px;font-size:12px;color:var(--muted);flex-wrap:wrap;margin-top:12px}
+.meta .author{display:flex;align-items:center;gap:7px;color:#cfcfdd}
+.avatar{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;flex:none;color:#fff}
+.actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.act{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);border:1px solid var(--line);padding:5px 11px;border-radius:20px;transition:.18s;background:var(--panel2)}
+.act:hover{color:#fff;border-color:var(--accent)}
+.act.on{color:var(--accent);border-color:var(--accent);background:rgba(255,59,92,.1)}
+.act .heart{font-size:13px}
+.vlist{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+.vitem{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;padding:15px 18px;border-bottom:1px solid var(--line);transition:.18s}
+.vitem:last-child{border-bottom:none}
+.vitem:hover{background:var(--panel2)}
+.vitem .rank{font-size:19px;font-weight:800;color:#3d3d52;font-style:italic}
+.vitem:nth-child(1) .rank{color:var(--accent)}
+.vitem:nth-child(2) .rank{color:var(--accent2)}
+.vitem h3{font-size:15px;margin-bottom:4px}
+.vitem p{font-size:12.5px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vitem .sub{display:flex;gap:12px;font-size:11.5px;color:#7c7c93;margin-top:7px;flex-wrap:wrap}
+
+/* 品牌解析 */
+.essay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:40px;align-items:start}
+.essay .prose p{font-size:14.5px;color:#c2c2d2;margin-bottom:16px}
+.essay .prose h3{margin:26px 0 10px;color:#fff;display:flex;align-items:center;gap:9px}
+.essay .prose h3::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--accent)}
+.essay .side{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:22px;position:relative}
+.essay .side h3{font-size:15px;margin-bottom:14px}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.kv:last-child{border-bottom:none}
+.kv b{color:var(--accent2);font-weight:700}
+.side .quote{margin-top:16px;font-size:12.5px;color:var(--muted);border-left:3px solid var(--accent);padding-left:12px;line-height:1.8}
+
+/* 专题 */
+.special-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.special{padding:22px;display:flex;flex-direction:column;gap:13px;position:relative;overflow:hidden}
+.special::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(255,59,92,.18),transparent 70%)}
+.special .status{font-size:11px;color:var(--accent2);display:flex;align-items:center;gap:6px}
+.special .status i{width:6px;height:6px;border-radius:50%;background:var(--accent2);animation:pulse 2s infinite}
+.special ol{list-style:none;display:flex;flex-direction:column;gap:8px;margin-top:2px}
+.special ol li{font-size:12.5px;color:#b3b3c6;padding-left:16px;position:relative}
+.special ol li::before{content:"›";position:absolute;left:0;color:var(--accent)}
+.special ol li span{font-size:11px;color:#6f6f86;margin-left:6px}
+
+/* 创作者 */
+.creators{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.creator{padding:20px;text-align:center}
+.creator .ava-lg{width:64px;height:64px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:24px;font-weight:800;color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.creator h3{font-size:15px;margin-bottom:3px}
+.creator .field{font-size:11.5px;color:var(--accent2);margin-bottom:10px}
+.creator p{font-size:12.5px;color:var(--muted);line-height:1.75;text-align:left}
+.creator .nums{display:flex;justify-content:center;gap:16px;margin-top:13px;padding-top:13px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted)}
+.creator .nums b{color:#fff;display:block;font-size:14px}
+
+/* 图文索引 + 评论 */
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start}
+.index-list{display:flex;flex-direction:column;gap:12px}
+.idx{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:12px;align-items:center}
+.idx img{width:110px;aspect-ratio:16/10;object-fit:cover;border-radius:9px}
+.idx h3{font-size:14px;margin-bottom:5px}
+.idx p{font-size:12px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.comments{display:flex;flex-direction:column;gap:13px}
+.cmt{padding:16px 18px}
+.cmt .top{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.cmt .top b{font-size:13px}
+.cmt .top time{font-size:11px;color:#6f6f86;margin-left:auto}
+.cmt p{font-size:13px;color:#c2c2d2}
+.cmt .stars{color:var(--accent2);font-size:12px;letter-spacing:2px;margin-top:7px}
+.rating-summary{display:flex;align-items:center;gap:22px;padding:20px;margin-bottom:6px}
+.rating-summary .big{font-size:44px;font-weight:800;line-height:1;color:#fff}
+.rating-summary .bars{flex:1;display:flex;flex-direction:column;gap:6px}
+.bar{display:flex;align-items:center;gap:9px;font-size:11px;color:var(--muted)}
+.bar .track{flex:1;height:6px;border-radius:3px;background:#262633;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:3px}
+
+/* 动态 / FAQ / 合作 / 投稿 */
+.three-col{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+.panel{padding:22px;border-radius:var(--radius);border:1px solid var(--line);background:var(--panel)}
+.panel h3{font-size:16px;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.panel h3::before{content:"";width:4px;height:15px;border-radius:2px;background:var(--accent)}
+.timeline{display:flex;flex-direction:column;gap:15px}
+.tl{position:relative;padding-left:18px}
+.tl::before{content:"";position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(255,59,92,.18)}
+.tl time{font-size:11px;color:var(--accent2);display:block;margin-bottom:2px}
+.tl p{font-size:13px;color:#bcbccc}
+.faq details{border-bottom:1px solid var(--line);padding:11px 0}
+.faq details:last-child{border-bottom:none}
+.faq summary{font-size:13.5px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;color:#dedee8}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:18px;line-height:1;flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq details p{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.8}
+.partners{display:flex;flex-wrap:wrap;gap:10px}
+.partner{font-size:12px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;color:#b9b9ca;background:var(--panel2);transition:.18s}
+.partner:hover{border-color:var(--accent2);color:#fff;transform:translateY(-2px)}
+.contact-box .row{display:flex;justify-content:space-between;font-size:12.5px;padding:8px 0;border-bottom:1px dashed var(--line);color:var(--muted)}
+.contact-box .row b{color:#e6e6f0;font-weight:600}
+.contact-box .btns{display:flex;gap:9px;margin-top:15px;flex-wrap:wrap}
+.mini-btn{font-size:12px;padding:7px 14px;border-radius:8px;background:var(--accent);color:#fff;font-weight:700;transition:.18s}
+.mini-btn:hover{filter:brightness(1.12)}
+.mini-btn.ghost{background:var(--panel2);border:1px solid var(--line);color:#cfcfdd}
+
+/* 页脚 */
+footer.site{border-top:1px solid var(--line);background:#0a0a10;padding:46px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:32px}
+.foot-brand p{font-size:12.5px;color:var(--muted);margin-top:12px;max-width:340px;line-height:1.85}
+.foot-col h4{font-size:13px;margin-bottom:13px;color:#e2e2ec}
+.foot-col a{display:block;font-size:12.5px;color:var(--muted);padding:4px 0;transition:.15s}
+.foot-col a:hover{color:var(--accent)}
+.foot-bottom{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:#6f6f86;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* Toast & 弹窗 */
+#toast{position:fixed;left:50%;bottom:38px;transform:translate(-50%,20px);background:#22222e;border:1px solid var(--accent);color:#fff;font-size:13px;padding:11px 20px;border-radius:10px;opacity:0;pointer-events:none;transition:.28s;z-index:300;box-shadow:0 12px 30px rgba(0,0,0,.6)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(5,5,10,.78);display:none;place-items:center;z-index:250;padding:20px;backdrop-filter:blur(4px)}
+.modal.show{display:grid}
+.modal-box{background:var(--panel);border:1px solid var(--line);border-radius:16px;max-width:440px;width:100%;padding:26px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.7)}
+.modal-box h3{font-size:17px;margin-bottom:12px}
+.modal-box p{font-size:13px;color:var(--muted);line-height:1.8}
+.modal-box .close{position:absolute;right:14px;top:12px;font-size:20px;color:var(--muted);line-height:1}
+.modal-box .close:hover{color:#fff}
+.modal-box textarea,.modal-box input{width:100%;margin-top:12px;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:10px 12px;color:var(--text);font-size:13px;outline:none;resize:vertical}
+.modal-box textarea:focus,.modal-box input:focus{border-color:var(--accent)}
+.modal-box .submit{margin-top:14px;width:100%;padding:11px;border-radius:9px;background:var(--accent);color:#fff;font-weight:700;font-size:14px}
+
+#topBtn{position:fixed;right:20px;bottom:22px;width:44px;height:44px;border-radius:50%;background:var(--panel2);border:1px solid var(--line);display:grid;place-items:center;z-index:150;opacity:0;pointer-events:none;transition:.25s}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{border-color:var(--accent);color:var(--accent)}
+
+@media(max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:30px}
+  .hero-art{max-width:520px;margin:0 auto}
+  .focus-grid,.two-col,.essay{grid-template-columns:1fr}
+  .special-grid,.creators,.three-col{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--panel);border-bottom:1px solid var(--line);flex-direction:column;padding:10px 16px;gap:2px}
+  nav.main.open{display:flex}
+  header.site .wrap{position:relative}
+  .burger{display:grid}
+  .searchbox{width:auto;flex:1;min-width:0}
+}
+@media(max-width:700px){
+  .section{padding:42px 0}
+  .special-grid,.creators,.three-col{grid-template-columns:minmax(0,1fr)}
+  .herostats{gap:8px}
+  .hero-art .float{left:8px;bottom:-14px}
+  .foot-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .idx{grid-template-columns:84px minmax(0,1fr)}
+  .idx img{width:84px}
+  .searchbox{display:none}
+  .searchbox.mobile-show{display:flex;position:absolute;top:100%;left:0;right:0;margin:8px 16px;width:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice" role="alert">
+    <div class="wrap">
+      <span class="dot"></span>
+      <span class="txt">官方发布：12 月新片单上线，「夜魔经典修复计划」首批 48 部高清电影已开放免费观看，同步开启年度观众投票。</span>
+      <a class="more" href="#updates">查看动态</a>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="4410夜魔影院首页">
+        <span class="mark">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="#fff" stroke-width="2"/><path d="M10 8.7l6 3.3-6 3.3z" fill="#fff"/></svg>
+        </span>
+        4410夜魔影院
+      </a>
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <a href="#films">免费电影</a>
+        <a href="#special">专题企划</a>
+        <a href="#essay">品牌解析</a>
+        <a href="#creators">创作者</a>
+        <a href="#community">口碑评论</a>
+        <a href="#updates">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <form class="searchbox" id="searchForm" role="search" onsubmit="return false;">
+        <input id="searchInput" type="search" placeholder="搜索电影、导演或创作者…" aria-label="站内搜索">
+        <button type="submit" aria-label="搜索">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="#fff" stroke-width="2.4"/><path d="M16.5 16.5L21 21" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="#e8e8f0" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="badge-official">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.6 6.2L21 9l-5 4.6L17.3 21 12 17.6 6.7 21 8 13.6 3 9l6.4-.8z" fill="#ff3b5c"/></svg>
+          官方网站 · 企业级免费电影平台
+        </span>
+        <h1 id="heroTitle">4410夜魔影院<br><em>免费电影</em>的高清观影主场</h1>
+        <p class="lead">
+          作为深耕影视放映领域的专业视频品牌，<strong>4410夜魔影院</strong>以正版授权与高清片源为核心，
+          为观众与创作者搭建开放、真实、可持续运营的内容生态。从院线新片到独立影像，
+          从修复经典到原创短片，这里是一场属于影迷的长期陪伴。
+        </p>
+        <div class="btnrow">
+          <a class="btn btn-primary" href="#films">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4l14 8-14 8z" fill="#fff"/></svg>
+            立即免费观看
+          </a>
+          <a class="btn btn-ghost" href="#creators">认识创作者</a>
+          <button class="btn btn-ghost" type="button" data-open="submitModal">投稿我的作品</button>
+        </div>
+        <div class="herostats">
+          <div>
+            <div class="num" data-count="12680">12,680<span>+</span></div>
+            <div class="lbl">高清片源持续更新</div>
+          </div>
+          <div>
+            <div class="num" data-count="326">326<span>位</span></div>
+            <div class="lbl">签约与合作创作者</div>
+          </div>
+          <div>
+            <div class="num" data-count="98">98<span>%</span></div>
+            <div class="lbl">观众口碑好评率</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 800'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23191527'/%3E%3Cstop offset='1' stop-color='%23330d1c'/%3E%3C/linearGradient%3E%3ClinearGradient id='beam' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff3b5c' stop-opacity='.85'/%3E%3Cstop offset='1' stop-color='%23ffb020' stop-opacity='0'/%3E%3C/linearGradient%3E%3CradialGradient id='glow' cx='.5' cy='.42' r='.5'%3E%3Cstop offset='0' stop-color='%23ff5a76' stop-opacity='.5'/%3E%3Cstop offset='1' stop-color='%23ff5a76' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='640' height='800' fill='url(%23bg)'/%3E%3Ccircle cx='320' cy='350' r='300' fill='url(%23glow)'/%3E%3Cpath d='M180 0 h280 L390 800 H250 Z' fill='url(%23beam)' opacity='.35'/%3E%3Cg stroke='%23ff8fa1' stroke-width='1.2' fill='none' opacity='.55'%3E%3Ccircle cx='320' cy='360' r='150'/%3E%3Ccircle cx='320' cy='360' r='108'/%3E%3Ccircle cx='320' cy='360' r='66'/%3E%3C/g%3E%3Ccircle cx='320' cy='360' r='44' fill='%230d0d12' stroke='%23ff3b5c' stroke-width='3'/%3E%3Cpath d='M308 342l30 18-30 18z' fill='%23ff3b5c'/%3E%3Cg fill='%23ffb020' opacity='.75'%3E%3Crect x='70' y='120' width='6' height='180' rx='3'/%3E%3Crect x='92' y='160' width='6' height='120' rx='3'/%3E%3Crect x='114' y='100' width='6' height='220' rx='3'/%3E%3C/g%3E%3Cg fill='%23ff3b5c' opacity='.6'%3E%3Crect x='520' y='140' width='6' height='160' rx='3'/%3E%3Crect x='542' y='190' width='6' height='100' rx='3'/%3E%3C/g%3E%3Cg stroke='%23ffffff' stroke-opacity='.18' stroke-width='1'%3E%3Cpath d='M0 620h640M0 680h640M0 740h640'/%3E%3C/g%3E%3Ctext x='320' y='700' text-anchor='middle' font-family='Arial' font-size='30' font-weight='bold' fill='%23ffffff' fill-opacity='.9'%3E4410 夜魔影院%3C/text%3E%3Ctext x='320' y='734' text-anchor='middle' font-family='Arial' font-size='15' fill='%23ff8fa1' letter-spacing='6'%3EFREE FILM NIGHT%3C/text%3E%3C/svg%3E"
+               alt="4410夜魔影院首屏主视觉：暗红光束包围的电影播放标志" width="640" height="800">
+        </div>
+        <div class="float">
+          <span class="playmini">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 5l12 7-12 7z" fill="#fff"/></svg>
+          </span>
+          <div>
+            <b>正在放映 · 《雾港来信》</b>
+            <small>修复版 4K · 10.2 万人在看</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 免费电影主内容 -->
+  <section class="section" id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Now Streaming</span>
+          <h2 id="filmsTitle">免费电影焦点推荐</h2>
+          <p>由 4410夜魔影院编辑团队与创作者共同挑选，本期主打修复、原创与口碑三条线索，全部支持高清免费播放。</p>
+        </div>
+        <a class="btn btn-ghost" href="#community">查看全部口碑</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="card focus-main">
+          <div class="cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230b1220'/%3E%3Cstop offset='1' stop-color='%231d2f45'/%3E%3C/linearGradient%3E%3ClinearGradient id='water' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%232a3f57'/%3E%3Cstop offset='1' stop-color='%230a1018'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23sky)'/%3E%3Ccircle cx='620' cy='110' r='46' fill='%23e8eef7' opacity='.85'/%3E%3Ccircle cx='604' cy='98' r='12' fill='%23c9d6e5' opacity='.5'/%3E%3Cpath d='M0 300 Q160 250 320 290 T800 280 V450 H0 Z' fill='url(%23water)'/%3E%3Cg fill='%23070c12'%3E%3Cpath d='M120 300h40l-8-70h-24z'/%3E%3Cpath d='M170 310h30l-6-52h-18z'/%3E%3C/g%3E%3Cg stroke='%23ffcf70' stroke-width='3' opacity='.8'%3E%3Cpath d='M540 150l14-22 14 22z' fill='%23ffcf70'/%3E%3Cpath d='M554 150v58'/%3E%3C/g%3E%3Cg opacity='.28' stroke='%23ffffff' stroke-width='1.5' fill='none'%3E%3Cpath d='M0 340q100 18 200 0t200 0 200 0 200 0'/%3E%3Cpath d='M0 372q100 16 200 0t200 0 200 0 200 0'/%3E%3C/g%3E%3Ctext x='60' y='408' font-family='Arial' font-size='26' font-weight='bold' fill='%23ffffff' fill-opacity='.92'%3E雾港来信%3C/text%3E%3Ctext x='60' y='432' font-family='Arial' font-size='13' fill='%23ffcf70' letter-spacing='4'%3ELETTERS FROM THE FOG%3C/text%3E%3C/svg%3E"
+                 alt="电影《雾港来信》修复版海报：夜色海港与远处灯塔" width="800" height="450">
+            <div class="play">
+              <span class="btnplay">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 5l12 7-12 7z" fill="#fff"/></svg>
+              </span>
+            </div>
+            <span class="dur">01:58:32</span>
+          </div>
+          <div class="body">
+            <span class="tag">编辑精选</span>
+            <h3>雾港来信：一封被海水浸透的修复经典</h3>
+            <p>4410夜魔影院联合修复团队逐帧重制的 4K 版本，保留胶片颗粒的同时重建了夜港的光影层次。故事从一封迟到了二十年的信说起，缓慢、克制，却后劲十足。</p>
+            <div class="meta">
+              <span class="author"><span class="avatar" style="background:#2a3f57">林</span>林序导演</span>
+              <span>128.6 万次播放</span>
+              <span>4.9 万点赞</span>
+            </div>
+            <div class="actions">
+              <button class="act js-like" type="button"><span class="heart">♥</span><span class="cnt">4.9万</span></button>
+              <button class="act js-fav" type="button">☆ 收藏</button>
+              <button class="act js-comment" type="button">评论</button>
+              <button class="act js-copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <div class="vitem">
+            <div class="rank">01</div>
+            <div>
+              <h3>夜班放映员：城市凌晨三点的光影记录</h3>
+              <p>凌晨三点半，放映厅只剩下一个观众。记录一家老影院的最后一百个夜晚。</p>
+              <div class="sub"><span>城市探索</span><span>62.4 万播放</span><span>纪录片</span></div>
+            </div>
+          </div>
+          <div class="vitem">
+            <div class="rank">02</div>
+            <div>
+              <h3>一支短片的诞生：从分镜到调色的 14 天</h3>
+              <p>免费电影创作者的幕后实录，完整呈现独立短片制作的流程与踩坑经验。</p>
+              <div class="sub"><span>创作幕后</span><span>48.1 万播放</span><span>教程</span></div>
+            </div>
+          </div>
+          <div class="vitem">
+            <div class="rank">03</div>
+            <div>
+              <h3>如何在家做出电影质感的夜景灯光</h3>
+              <p>三盏灯、一张黑布，用最低成本复刻霓虹夜戏，适合入门创作者的实用技巧。</p>
+              <div class="sub"><span>实用技巧</span><span>39.7 万播放</span><span>教程</span></div>
+            </div>
+          </div>
+          <div class="vitem">
+            <div class="rank">04</div>
+            <div>
+              <h3>老片修复室：让 1978 年的画面重新呼吸</h3>
+              <p>走进 4410夜魔影院修复实验室，看技术团队如何一点点还原被划痕覆盖的影像。</p>
+              <div class="sub"><span>知识科普</span><span>31.2 万播放</span><span>纪录</span></div>
+            </div>
+          </div>
+          <div class="vitem">
+            <div class="rank">05</div>
+            <div>
+              <h3>一个人的午夜影院：独居影迷的观影清单</h3>
+              <p>关于孤独、陪伴与治愈的十部片单，写给每个在深夜打开播放键的人。</p>
+              <div class="sub"><span>治愈影像</span><span>27.9 万播放</span><span>片单</span></div>
+            </div>
+          </div>
+          <div class="vitem">
+            <div class="rank">06</div>
+            <div>
+              <h3>免费电影怎么选？五条避坑与选片方法</h3>
+              <p>从片源清晰度、字幕质量到音频轨道，教你快速判断一部片子值不值得看。</p>
+              <div class="sub"><span>经验分享</span><span>21.5 万播放</span><span>攻略</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌解析 -->
+  <section class="section" id="essay" aria-labelledby="essayTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Brand Insight</span>
+          <h2 id="essayTitle">4410夜魔影院：免费电影平台的品牌深度解析</h2>
+          <p>为什么一家免费电影平台值得被长期信任？我们从内容、技术与社区三个角度给出了答案。</p>
+        </div>
+      </div>
+
+      <div class="essay">
+        <div class="prose">
+          <h3>一、内容逻辑：免费不等于降级</h3>
+          <p>很多人对「免费电影」有天然疑虑：画质会不会很糊？广告会不会很多？片源是不是盗版？4410夜魔影院从成立第一天起就把这些问题当作产品底线来处理。平台影视内容全部来自正版授权、公版片源与创作者自主上传三种渠道，每一部上架作品都经过清晰的版权核对与画质检测。你能在页面上看到的每一条「高清」标签，背后是针对分辨率、码率和音轨的逐项核验，而不是营销话术。对于修复类内容，我们还会额外标注修复年份与来源版本，让观众清楚地知道自己看到的是哪一版。</p>
+          <p>在选片结构上，平台把内容分成三条主线：院线与经典长片、独立短片与纪录片、以及创作者原创栏目。三条主线分别对应不同的观看场景——周末想认真看一部完整电影、通勤路上想看十几分钟的短片、或者想跟着创作者学点东西。这种结构化编排让免费电影不再是「随便翻翻」，而是一种可以规划的观影生活。</p>
+
+          <h3>二、技术底座：让高清真正跑得动</h3>
+          <p>高清播放体验取决于片源、编码与分发三件事。4410夜魔影院采用自适应码率方案，会根据网络状况在 480P 到 1080P 之间平滑切换，弱网环境下优先保证不卡顿，网络恢复后自动回到最高清晰度。对于支持 4K 的设备与线路，平台会优先推送修复版高码率片源。播放器内置字幕调节、倍速、断点续播与收藏同步功能，切换设备后可以从上次离开的位置继续观看，这对习惯在手机、平板和电视之间来回切换的观众尤其重要。</p>
+          <p>在内容安全与体验治理上，平台建立了举报响应机制与创作者信用体系。每一条视频下方都提供便捷的反馈入口，涉及版权、画质、字幕错误等问题都会进入人工复核流程。我们相信，「持续运营」不是一句口号，而是由这些看起来琐碎的机制一点点堆出来的。</p>
+
+          <h3>三、社区生态：创作者与观众的双向奔赴</h3>
+          <p>4410夜魔影院不只是一个看片的地方，更是一个创作者愿意留下来的社区。平台为创作者提供作品展示、数据反馈、专题推荐与投稿通道，也会定期组织主题创作征集，例如「午夜十分钟」「城市夜行」「修复计划」等企划。观众的点赞、收藏与评论会以真实数据的形式反馈给创作者，帮助他们判断选题与表达方式。很多创作者告诉我们，他们最看重的并不是流量数字，而是评论区里那些认真讨论镜头与叙事的留言。</p>
+          <p>正因为如此，平台的口碑并不是靠一次推广建立起来的，而是靠一部片子、一条评论、一次修复慢慢累积。我们希望 4410夜魔影院成为一个真实、温暖、有力量的内容社区：观众能找到值得信赖的免费电影，创作者能找到被看见的机会，而品牌则在这个过程中持续成长。</p>
+
+          <h3>四、面向未来：让免费电影成为日常</h3>
+          <p>接下来一年，平台会继续扩大修复片库、完善创作者扶持计划，并上线更细致的片单工具与观影记录功能。我们不会把「免费」当作流量噱头，而是把它当作一种长期承诺——让每一个想在夜晚打开一部好电影的人，都能以最低的门槛获得高清、专业、正版的观影体验。这就是 4410夜魔影院作为一家视频品牌最朴素的坚持。</p>
+        </div>
+
+        <aside class="side">
+          <h3>平台速览</h3>
+          <div class="kv"><span>品牌定位</span><b>免费电影视频平台</b></div>
+          <div class="kv"><span>片源结构</span><b>正版 · 公版 · 原创</b></div>
+          <div class="kv"><span>最高画质</span><b>4K 修复版</b></div>
+          <div class="kv"><span>社区创作者</span><b>326+ 位</b></div>
+          <div class="kv"><span>更新频率</span><b>每日上新</b></div>
+          <div class="kv"><span>运营状态</span><b>持续运营中</b></div>
+          <div class="quote">“我们想让免费电影不再是妥协，而是另一种品质选择。”——4410夜魔影院内容团队</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="section" id="special" aria-labelledby="specialTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Editorial Projects</span>
+          <h2 id="specialTitle">专题企划与原创片单</h2>
+          <p>每一期专题都由编辑与创作者共同策划，围绕免费电影的不同侧面展开，持续更新中。</p>
+        </div>
+      </div>
+
+      <div class="special-grid">
+        <article class="card special">
+          <span class="tag">修复企划</span>
+          <h3>夜魔经典修复计划</h3>
+          <p class="muted" style="font-size:12.5px">联合技术团队对黑白与彩色老片进行逐帧修复，首批上线 48 部，全部支持高清免费观看。</p>
+          <div class="status"><i></i>更新中 · 已上线 48 部</div>
+          <ol>
+            <li>雾港来信（4K 修复版）<span>01:58</span></li>
+            <li>旧城灯火（2K 重制）<span>01:34</span></li>
+            <li>雨夜车站（胶片色彩重建）<span>00:52</span></li>
+          </ol>
+        </article>
+
+        <article class="card special">
+          <span class="tag gold">创作征集</span>
+          <h3>午夜十分钟 · 短片挑战</h3>
+          <p class="muted" style="font-size:12.5px">面向所有创作者征集十分钟以内的夜主题短片，入选作品将获得首页推荐与创作激励。</p>
+          <div class="status"><i></i>报名中 · 投稿 214 部</div>
+          <ol>
+            <li>最后一班地铁<span>08:12</span></li>
+            <li>便利店的第七个顾客<span>09:40</span></li>
+            <li>凌晨四点的面包房<span>10:00</span></li>
+          </ol>
+        </article>
+
+        <article class="card special">
+          <span class="tag cool">深度策划</span>
+          <h3>独立影像观察室</h3>
+          <p class="muted" style="font-size:12.5px">聚焦低成本创作的现场，访谈导演与摄影指导，拆解一部短片如何从想法变成画面。</p>
+          <div class="status"><i></i>每周更新 · 第 12 期</div>
+          <ol>
+            <li>三平方米房间里的长镜头<span>影像</span></li>
+            <li>自然光拍摄的十种可能性<span>教程</span></li>
+            <li>独立导演的预算控制表<span>干货</span></li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section class="section" id="creators" aria-labelledby="creatorsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Creators</span>
+          <h2 id="creatorsTitle">4410夜魔影院创作者矩阵</h2>
+          <p>平台汇聚影像、修复、评论与生活记录方向的创作者，他们构成了免费电影内容生态最真实的部分。</p>
+        </div>
+      </div>
+
+      <div class="creators">
+        <article class="card creator">
+          <div class="ava-lg" style="background:linear-gradient(135deg,#ff3b5c,#7a1f3d)">林</div>
+          <h3>林序导演</h3>
+          <div class="field">剧情短片 · 影像叙事</div>
+          <p>独立导演，擅长用克制镜头讲城市里的小人物。作品曾入围多个短片影展，在 4410夜魔影院持续更新创作手记与拍摄现场记录。</p>
+          <div class="nums"><span><b>46</b>作品</span><span><b>28.6万</b>粉丝</span></div>
+        </article>
+
+        <article class="card creator">
+          <div class="ava-lg" style="background:linear-gradient(135deg,#3a6fd8,#16233f)">修</div>
+          <h3>修复师老周</h3>
+          <div class="field">老片修复 · 技术科普</div>
+          <p>从事胶片与数字修复工作十余年，负责夜魔修复计划的画面校准。喜欢把复杂技术讲得简单，让更多人理解一部老片重生的过程。</p>
+          <div class="nums"><span><b>38</b>作品</span><span><b>19.2万</b>粉丝</span></div>
+        </article>
+
+        <article class="card creator">
+          <div class="ava-lg" style="background:linear-gradient(135deg,#ffb020,#8a4b06)">阿</div>
+          <h3>阿麦的片单</h3>
+          <div class="field">电影评论 · 片单推荐</div>
+          <p>每周更新一期免费电影片单，专注冷门佳作与类型片梳理。相信选片是一种能力，也愿意把这份能力分享给每一个影迷。</p>
+          <div class="nums"><span><b>72</b>作品</span><span><b>41.5万</b>粉丝</span></div>
+        </article>
+
+        <article class="card creator">
+          <div class="ava-lg" style="background:linear-gradient(135deg,#1fa97a,#0d3d2d)">陈</div>
+          <h3>陈屿夜行</h3>
+          <div class="field">城市纪录 · 夜景拍摄</div>
+          <p>长期拍摄城市夜间影像，习惯一个人扛着相机走过凌晨的街道。作品以真实、安静著称，也常分享夜拍设备与路线攻略。</p>
+          <div class="nums"><span><b>54</b>作品</span><span><b>23.8万</b>粉丝</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文索引 + 口碑 -->
+  <section class="section" id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Index &amp; Reviews</span>
+          <h2 id="communityTitle">图文索引与观众口碑</h2>
+          <p>以文字索引串联免费电影内容，以真实短评记录观众感受。口碑是平台最看重的资产。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h3 style="font-size:16px;margin-bottom:14px">近期图文索引</h3>
+          <div class="index-list">
+            <article class="card idx">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%23111a26'/%3E%3Cg stroke='%23ffcf70' stroke-width='2' fill='none' opacity='.8'%3E%3Crect x='28' y='36' width='264' height='128' rx='4'/%3E%3Cpath d='M28 100h264M124 36v128'/%3E%3C/g%3E%3Ccircle cx='76' cy='68' r='16' fill='%23ff3b5c' opacity='.8'/%3E%3Cpath d='M160 120l36 20-36 20z' fill='%23ffcf70' opacity='.85'/%3E%3C/svg%3E" alt="图文索引缩略图：放映厅分镜头脚本与场记板" width="320" height="200">
+              <div>
+                <h3>从分镜到成片：一部免费短片的制作全流程</h3>
+                <p>拆解选题、脚本、拍摄与剪辑四个阶段，附创作者的实际时间表。</p>
+              </div>
+            </article>
+            <article class="card idx">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Cdefs%3E%3ClinearGradient id='n1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230d1320'/%3E%3Cstop offset='1' stop-color='%23223047'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='320' height='200' fill='url(%23n1)'/%3E%3Cg fill='%23ffb020' opacity='.8'%3E%3Crect x='52' y='60' width='26' height='90' rx='3'/%3E%3Crect x='92' y='40' width='26' height='110' rx='3'/%3E%3Crect x='132' y='76' width='26' height='74' rx='3'/%3E%3C/g%3E%3Cg fill='%23ff3b5c' opacity='.75'%3E%3Crect x='188' y='52' width='26' height='98' rx='3'/%3E%3Crect x='228' y='88' width='26' height='62' rx='3'/%3E%3C/g%3E%3Cpath d='M40 164h240' stroke='%23ffffff' stroke-opacity='.25'/%3E%3C/svg%3E" alt="图文索引缩略图：城市楼宇夜景灯光柱状构图" width="320" height="200">
+              <div>
+                <h3>夜景拍摄攻略：用城市灯光讲一个故事</h3>
+                <p>从机位选择到后期调色，把杂乱的霓虹整理成有秩序的画面语言。</p>
+              </div>
+            </article>
+            <article class="card idx">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%231b1420'/%3E%3Cg stroke='%23ff8fa1' stroke-width='2' opacity='.7' fill='none'%3E%3Cpath d='M30 60q60-30 120 0t140 0'/%3E%3Cpath d='M30 100q60-30 120 0t140 0'/%3E%3Cpath d='M30 140q60-30 120 0t140 0'/%3E%3C/g%3E%3Ccircle cx='230' cy='86' r='30' fill='none' stroke='%23ffb020' stroke-width='3'/%3E%3Cpath d='M222 72l20 14-20 14z' fill='%23ffb020'/%3E%3C/svg%3E" alt="图文索引缩略图：声波曲线环绕播放按钮" width="320" height="200">
+              <div>
+                <h3>声音也是主角：免费电影里的配乐细节</h3>
+                <p>聊聊环境音、留白与主题旋律如何塑造一部片子的情绪底色。</p>
+              </div>
+            </article>
+            <article class="card idx">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 200'%3E%3Crect width='320' height='200' fill='%230f1d1a'/%3E%3Ccircle cx='160' cy='100' r='54' fill='none' stroke='%231fa97a' stroke-width='3'/%3E%3Ccircle cx='160' cy='100' r='30' fill='%231fa97a' opacity='.25'/%3E%3Cg stroke='%23ffffff' stroke-opacity='.35'%3E%3Cpath d='M0 100h60M260 100h60M160 0v30M160 170v30'/%3E%3C/g%3E%3Cpath d='M150 88l24 12-24 12z' fill='%231fa97a'/%3E%3C/svg%3E" alt="图文索引缩略图：绿色圆环中的播放符号" width="320" height="200">
+              <div>
+                <h3>一个人也能看下去：适合深夜的十部片</h3>
+                <p>节奏舒缓、情绪克制的片单，给不想被打扰的夜晚一点陪伴。</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <div class="card rating-summary">
+            <div>
+              <div class="big">4.8</div>
+              <div class="muted" style="font-size:12px">综合口碑评分</div>
+            </div>
+            <div class="bars">
+              <div class="bar"><span>画质</span><span class="track"><span class="fill" style="width:96%"></span></span></div>
+              <div class="bar"><span>片源</span><span class="track"><span class="fill" style="width:92%"></span></span></div>
+              <div class="bar"><span>体验</span><span class="track"><span class="fill" style="width:94%"></span></span></div>
+              <div class="bar"><span>社区</span><span class="track"><span class="fill" style="width:89%"></span></span></div>
+            </div>
+          </div>
+          <div class="comments">
+            <article class="card cmt">
+              <div class="top"><span class="avatar" style="background:#7a1f3d">顾</span><b>顾清和</b><time>12 月 1 日</time></div>
+              <p>修复版的《雾港来信》真的惊艳，颗粒感保留了，但没有以前那种模糊感，夜戏终于能看清人脸了。</p>
+              <div class="stars">★★★★★</div>
+            </article>
+            <article class="card cmt">
+              <div class="top"><span class="avatar" style="background:#3a6fd8">易</span><b>易南</b><time>11 月 30 日</time></div>
+              <p>片源更新比我预期稳定，几乎每天都能刷到新东西。希望能多一些冷门欧洲片。</p>
+              <div class="stars">★★★★☆</div>
+            </article>
+            <article class="card cmt">
+              <div class="top"><span class="avatar" style="background:#1fa97a">禾</span><b>禾木</b><time>11 月 29 日</time></div>
+              <p>作为创作者最感动的是评论区会认真讨论镜头，而不是只留一句「好看」。这种氛围很难得。</p>
+              <div class="stars">★★★★★</div>
+            </article>
+            <article class="card cmt">
+              <div class="top"><span class="avatar" style="background:#8a4b06">赵</span><b>赵一舟</b><time>11 月 28 日</time></div>
+              <p>弱网环境下自动降清晰度这点做得不错，地铁上也能顺畅看，断点续播很实用。</p>
+            </article>
+            <article class="card cmt">
+              <div class="top"><span class="avatar" style="background:#ff3b5c">林</span><b>林间小径</b><time>11 月 27 日</time></div>
+              <p>建议专题页能加个收藏功能，想看的企划太多了，翻起来有点找不着。</p>
+              <div class="stars">★★★★☆</div>
+            </article>
+            <article class="card cmt">
+              <div class="top"><span class="avatar" style="background:#3a6fd8">宁</span><b>宁小满</b><time>11 月 26 日</time></div>
+              <p>投稿流程比想象简单，上传后第三天就收到编辑反馈，指出了字幕时间轴的问题，很专业。</p>
+              <div class="stars">★★★★★</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 / 合作 / 投稿 -->
+  <section class="section" id="updates" aria-labelledby="updatesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Updates &amp; Support</span>
+          <h2 id="updatesTitle">企业动态、合作与投稿入口</h2>
+          <p>官方发布平台最新进展，也欢迎品牌方与创作者一起参与免费电影内容生态的建设。</p>
+        </div>
+      </div>
+
+      <div class="three-col">
+        <div class="panel">
+          <h3>企业动态</h3>
+          <div class="timeline">
+            <div class="tl"><time>2026 年 12 月 1 日</time><p>「夜魔经典修复计划」第二批 48 部影片上线，全部支持高清免费观看。</p></div>
+            <div class="tl"><time>2026 年 11 月 22 日</time><p>平台创作者扶持计划升级，新增短片创作激励与专题推荐位。</p></div>
+            <div class="tl"><time>2026 年 11 月 10 日</time><p>年度观众投票通道开启，观众可为自己喜爱的免费电影与创作者投票。</p></div>
+            <div class="tl"><time>2026 年 10 月 28 日</time><p>4410夜魔影院与多家独立影像机构达成内容合作，扩充纪录片片库。</p></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>合作品牌与伙伴</h3>
+          <p class="muted" style="font-size:12.5px;margin-bottom:14px">我们与影像机构、设备厂商与内容平台保持长期合作，共同提升高清观影体验。</p>
+          <div class="partners">
+            <span class="partner">光影放映厅</span>
+            <span class="partner">独立影像联盟</span>
+            <span class="partner">拾光修复工作室</span>
+            <span class="partner">夜行摄影社</span>
+            <span class="partner">南方纪录片计划</span>
+            <span class="partner">城市文化基金</span>
+          </div>
+        </div>
+
+        <div class="panel contact-box">
+          <h3>联系与投稿</h3>
+          <div class="row"><span>合作邮箱</span><b>partner@4410yemofficial.cn</b></div>
+          <div class="row"><span>投稿邮箱</span><b>create@4410yemofficial.cn</b></div>
+          <div class="row"><span>媒体咨询</span><b>press@4410yemofficial.cn</b></div>
+          <div class="row"><span>审核时效</span><b>3 个工作日内</b></div>
+          <div class="btns">
+            <button class="mini-btn" type="button" data-open="submitModal">我要投稿</button>
+            <button class="mini-btn ghost js-copy" type="button">复制官网链接</button>
+            <button class="mini-btn ghost" type="button" data-open="feedbackModal">反馈问题</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Help Center</span>
+          <h2 id="faqTitle">4410夜魔影院常见问题</h2>
+          <p>关于免费观看、画质、投稿与账号的常见疑问，官方统一答复如下。</p>
+        </div>
+      </div>
+      <div class="faq panel" style="padding:14px 24px">
+        <details open>
+          <summary>4410夜魔影院的免费电影真的全部免费吗？</summary>
+          <p>平台内标注「免费」的影片均可直接观看，不需要付费解锁。我们通过正版授权、公版片源与创作者自主上传三种方式控制内容成本，从而让免费观看成为长期可持续的模式。</p>
+        </details>
+        <details>
+          <summary>免费电影的画质能达到多高？</summary>
+          <p>常规片源支持 720P 与 1080P 高清播放，修复计划中的重点影片提供 4K 版本。播放器会根据网络状况自动调整清晰度，也可以手动在设置中选择。</p>
+        </details>
+        <details>
+          <summary>观看时卡顿或黑屏怎么办？</summary>
+          <p>建议先检查网络并尝试刷新页面；若持续出现问题，可通过页面中的「反馈问题」入口提交设备型号与影片名称，技术团队会在工作日内跟进。</p>
+        </details>
+        <details>
+          <summary>如何向平台投稿自己的作品？</summary>
+          <p>点击导航或页面中的「我要投稿」按钮，填写作品名称、时长与内容简介即可提交。作品需为原创或已获得完整授权，审核通过后会进入编辑推荐池。</p>
+        </details>
+        <details>
+          <summary>投稿作品会保留版权吗？</summary>
+          <p>会。创作者保留作品著作权，平台仅在授权范围内进行展示与推荐。具体授权条款会在投稿确认邮件中说明。</p>
+        </details>
+        <details>
+          <summary>为什么某些老电影只有修复版？</summary>
+          <p>部分老片的原始介质已严重受损，平台优先上线经过专业修复的版本，以保证画面与音轨的完整性。修复版本会在详情页标注修复年份与来源。</p>
+        </details>
+        <details>
+          <summary>平台如何处理版权投诉？</summary>
+          <p>可通过反馈入口提交版权证明材料，平台承诺在收到有效投诉后及时核查并处理相关内容，维护正版与原创的内容环境。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" aria-label="返回4410夜魔影院首页">
+          <span class="mark">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="#fff" stroke-width="2"/><path d="M10 8.7l6 3.3-6 3.3z" fill="#fff"/></svg>
+          </span>
+          4410夜魔影院
+        </a>
+        <p>4410夜魔影院官方网站，专注免费电影高清播放与原创影像内容，与创作者一起持续运营有品质、有温度的免费电影内容生态。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#films">免费电影</a>
+        <a href="#special">专题企划</a>
+        <a href="#essay">品牌解析</a>
+        <a href="#community">图文索引</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#creators">创作者矩阵</a>
+        <a href="#community">观众口碑</a>
+        <a href="#updates">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#updates">合作与投稿</a>
+        <a href="#essay">品牌故事</a>
+        <a href="#faq">版权说明</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 4410夜魔影院 版权所有 · 持续运营中</span>
+      <span>官方发布 · 正版高清 · 免费电影平台 · 备案号：京ICP备2026000000号</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿我的作品</h3>
+    <p>请填写作品基本信息，编辑团队会在 3 个工作日内通过邮件回复审核结果。</p>
+    <input type="text" id="subName" placeholder="作品名称" aria-label="作品名称">
+    <input type="text" id="subContact" placeholder="联系邮箱" aria-label="联系邮箱">
+    <textarea id="subDesc" rows="3" placeholder="作品简介与时长" aria-label="作品简介"></textarea>
+    <button class="submit" type="button" id="submitBtn">提交投稿</button>
+  </div>
+</div>
+
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal-box">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="fbTitle">反馈问题</h3>
+    <p>遇到播放异常、字幕错误或版权问题，请在此提交，我们会尽快核查处理。</p>
+    <textarea id="fbText" rows="4" placeholder="请描述你遇到的问题…" aria-label="问题描述"></textarea>
+    <button class="submit" type="button" id="fbBtn">提交反馈</button>
+  </div>
+</div>
+
+<div class="modal" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="cmTitle">
+  <div class="modal-box">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="cmTitle">发表评论</h3>
+    <p>分享你对这部免费电影的看法，好的评论会被更多影迷看到。</p>
+    <textarea id="cmText" rows="4" placeholder="写下你的观影感受…" aria-label="评论内容"></textarea>
+    <button class="submit" type="button" id="cmBtn">发布评论</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  // 搜索反馈
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); doSearch(); });
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){ toast('请输入电影、导演或创作者名称'); return; }
+    var pool = ['雾港来信','夜班放映员','老片修复室','午夜十分钟','阿麦的片单','陈屿夜行','夜魔经典修复计划'];
+    var hit = pool.filter(function(s){ return s.indexOf(q) > -1 || q.indexOf(s) > -1; });
+    if(hit.length){
+      toast('找到 ' + hit.length + ' 条相关结果：' + hit.join('、'));
+    }else{
+      toast('暂未找到「' + q + '」相关内容，已记录你的搜索需求');
+    }
+    searchInput.value = '';
+  }
+
+  // 点赞
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var on = btn.classList.toggle('on');
+      var raw = cnt.textContent.replace(/[^\d.]/g,'');
+      var num = parseFloat(raw) || 0;
+      num = on ? num + 0.1 : Math.max(0, num - 0.1);
+      cnt.textContent = num.toFixed(1) + '万';
+      toast(on ? '已点赞，感谢支持原创内容' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '♥ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入我的片单' : '已从片单移除');
+    });
+  });
+
+  // 复制链接
+  function copyLink(){
+    var link = location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ toast('链接已复制，可分享给影迷朋友'); }, function(){ fallbackCopy(link); });
+    }else{ fallbackCopy(link); }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制，可分享给影迷朋友'); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click', copyLink);
+  });
+
+  // 弹窗
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); var f = m.querySelector('textarea,input'); if(f) f.focus(); }
+  }
+  function closeModal(m){ m.classList.remove('show'); }
+  document.querySelectorAll('[data-open]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.getAttribute('data-open')); });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.closest('.modal')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ document.querySelectorAll('.modal.show').forEach(closeModal); }
+  });
+
+  // 评论弹窗
+  document.querySelectorAll('.js-comment').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal('commentModal'); });
+  });
+
+  // 提交按钮
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var email = document.getElementById('subContact').value.trim();
+    if(!name || !email){ toast('请填写作品名称与联系邮箱'); return; }
+    closeModal(document.getElementById('submitModal'));
+    document.getElementById('subName').value = '';
+    document.getElementById('subContact').value = '';
+    document.getElementById('subDesc').value = '';
+    toast('投稿已提交，编辑团队将在 3 个工作日内回复');
+  });
+  document.getElementById('fbBtn').addEventListener('click', function(){
+    var txt = document.getElementById('fbText').value.trim();
+    if(!txt){ toast('请先描述遇到的问题'); return; }
+    closeModal(document.getElementById('feedbackModal'));
+    document.getElementById('fbText').value = '';
+    toast('反馈已收到，感谢帮助平台变得更好');
+  });
+  document.getElementById('cmBtn').addEventListener('click', function(){
+    var txt = document.getElementById('cmText').value.trim();
+    if(!txt){ toast('评论内容不能为空'); return; }
+    closeModal(document.getElementById('commentModal'));
+    document.getElementById('cmText').value = '';
+    toast('评论已发布，感谢你的真实分享');
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 数字滚动
+  var counters = document.querySelectorAll('[data-count]');
+  var done = false;
+  function runCounters(){
+    if(done) return;
+    var trigger = window.scrollY + window.innerHeight;
+    var first = counters[0];
+    if(!first) return;
+    if(first.getBoundingClientRect().top + window.scrollY > trigger) return;
+    done = true;
+    counters.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var suffix = el.querySelector('span') ? el.querySelector('span').outerHTML : '';
+      var cur = 0;
+      var step = Math.max(1, Math.round(target / 48));
+      var timer = setInterval(function(){
+        cur += step;
+        if(cur >= target){ cur = target; clearInterval(timer); }
+        el.innerHTML = cur.toLocaleString('en-US') + suffix;
+      }, 22);
+    });
+  }
+  window.addEventListener('scroll', runCounters, {passive:true});
+  runCounters();
+})();
+</script>
+</body>
+              </html>
